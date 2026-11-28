@@ -60,18 +60,21 @@ I also have CTO experience at OTE Studio, where I worked on technical direction,
 
 ## Technical skills
 
-**Languages:** TypeScript, JavaScript, Python, C#, Java, C++
+**Languages:** TypeScript, JavaScript, Python, Java, C#, C++
 
-**Frontend & mobile:** React, React Native, Next.js, Vite, Tailwind CSS, Expo
+**Frontend:** HTML5, CSS3, React, Next.js, Vite, Tailwind CSS
 
-**Backend:** Node.js, Express, FastAPI, Django, Spring Boot, WebSockets, Socket.IO, REST APIs
+**Mobile:** React Native, Expo
 
-**Data & infrastructure:** PostgreSQL, Prisma, Redis, SQLite, Docker, CI/CD, Linux
+**Backend & APIs:** Node.js, Express, FastAPI, Django, Spring Boot, REST APIs, WebSockets, Socket.IO
+
+**Data:** PostgreSQL, Prisma, Redis, SQLite
+
+**Infrastructure & tools:** Docker, Linux, Git, GitHub, CI/CD
 
 **AI & realtime:** LLM integrations, speech-to-text, text-to-speech, voice pipelines, structured AI responses, realtime event systems
 
 **Leadership:** technical strategy, architecture, team coordination, code review, delivery planning, product-focused engineering
-
 ## Featured projects
 
 ### [UTTER-MODERN](https://github.com/DmytroZyniar/UTTER-MODERN)
