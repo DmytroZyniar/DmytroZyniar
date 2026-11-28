@@ -44,7 +44,18 @@ I also have CTO experience at OTE Studio, where I worked on technical direction,
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,java,cs,cpp,postgres,redis,docker,git,github" alt="Tech stack" />
+  <strong>Frontend & Mobile</strong><br />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,expo" alt="Frontend and mobile stack" />
+</p>
+
+<p align="center">
+  <strong>Backend & Languages</strong><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,python,django,fastapi,java,spring,cs,cpp" alt="Backend and languages stack" />
+</p>
+
+<p align="center">
+  <strong>Data & Infrastructure</strong><br />
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,linux,git,github" alt="Data and infrastructure stack" />
 </p>
 
 ## Technical skills
