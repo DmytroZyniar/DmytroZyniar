@@ -6,7 +6,7 @@
 
 I build and lead practical software products across web, mobile, realtime systems, and AI-powered experiences.
 
-[GitHub](https://github.com/DmytroZyniar) · [Email](mailto:dmytrozyniar@gmail.com)
+[GitHub](https://github.com/DmytroZyniar) · [Telegram](https://t.me/mrbuur) · [Email](mailto:dmytrozyniar@gmail.com)
 
 </div>
 
@@ -16,7 +16,7 @@ I build and lead practical software products across web, mobile, realtime system
 
 I am a full-stack engineer and technical leader focused on turning ideas into working products. As a CTO / Technical Lead, I own technical direction, architecture, delivery priorities, and engineering coordination for a team of 12 people.
 
-My strongest areas are backend architecture, realtime communication, voice interfaces, applied AI, authentication, data systems, and production deployment. I enjoy working across the stack — from product decisions and system design to implementation, testing, and release.
+My strongest areas are backend architecture, realtime communication, voice interfaces, applied AI, authentication, data systems, and production deployment. I enjoy working across the stack — from product decisions and system design to implementation, testing, and release.\n\nI also have CTO experience at OTE Studio, where I contributed to technical direction, product development, and engineering coordination.
 
 **Open to remote opportunities** in technical leadership, full-stack engineering, backend engineering, and AI-powered products.
 
@@ -73,4 +73,4 @@ If you are building a product and need someone who can combine hands-on engineer
 
 **Email:** [dmytrozyniar@gmail.com](mailto:dmytrozyniar@gmail.com)
 
-**GitHub:** [github.com/DmytroZyniar](https://github.com/DmytroZyniar)
+**GitHub:** [github.com/DmytroZyniar](https://github.com/DmytroZyniar)\n\n**Telegram:** [@mrbuur](https://t.me/mrbuur)
