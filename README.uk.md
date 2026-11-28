@@ -1,0 +1,104 @@
+<div align="center">
+
+# Дмитро Зиняр
+
+### CTO / Technical Lead · Full-Stack Engineer · Applied AI
+
+Створюю та розвиваю веб-, мобільні, realtime- та AI-продукти.
+
+[GitHub](https://github.com/DmytroZyniar) · [Telegram](https://t.me/mrbuur) · [Email](mailto:dmytrozyniar@gmail.com)
+
+[English](README.md) · [Українська](README.uk.md)
+
+<img src="https://komarev.com/ghpvc/?username=DmytroZyniar&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+
+</div>
+
+---
+
+## Про мене
+
+Я Дмитро Зиняр — full-stack розробник і технічний лідер із Рівного, Україна. Створюю веб-, мобільні, backend-, realtime- та AI-продукти — від перших архітектурних рішень до деплою й подальшого розвитку.
+
+Поєдную практичну розробку з продуктовим мисленням. Для мене важливі архітектура системи, зручність для користувача, безпека даних і стабільна робота продукту в production.
+
+Найбільше цікавлюся backend-архітектурою, realtime-комунікацією, голосовими інтерфейсами, прикладним AI, автентифікацією, базами даних та інфраструктурою.
+
+Також маю досвід CTO в OTE Studio: відповідав за технічний напрям, розвиток продуктів і координацію команди з 12 людей.
+
+**Відкритий до remote-пропозицій** у технічному лідерстві, full-stack/backend-розробці та AI-продуктах.
+
+## Досвід
+
+### CTO / Technical Lead — OTE Studio
+
+- Відповідав за технічний напрям і архітектурні рішення.
+- Координував роботу команди з 12 людей.
+- Поєднував продуктові пріоритети з практичними інженерними рішеннями.
+- Слідкував за якістю, підтримуваністю, безпекою та стабільністю розробки.
+
+### Full-Stack Developer — UTTER-MODERN
+
+- Брав участь у розробці AI-наставника для практики англійської та української мов.
+- Працював із realtime-голосовою комунікацією, розпізнаванням мовлення, AI-відповідями, text-to-speech, автентифікацією, базами даних і деплоєм.
+
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,java,cs,cpp,postgres,redis,docker,git,github" alt="Tech stack" />
+</p>
+
+## Technical skills
+
+**Мови:** TypeScript, JavaScript, Python, C#, Java, C++
+
+**Frontend і mobile:** React, React Native, Next.js, Vite, Tailwind CSS, Expo
+
+**Backend:** Node.js, Express, FastAPI, Django, Spring Boot, WebSockets, Socket.IO, REST API
+
+**Дані та інфраструктура:** PostgreSQL, Prisma, Redis, SQLite, Docker, CI/CD, Linux
+
+**AI та realtime:** LLM-інтеграції, speech-to-text, text-to-speech, голосові пайплайни, структуровані AI-відповіді, realtime-системи
+
+**Лідерство:** технічна стратегія, архітектура, координація команди, code review, планування delivery, продуктовий підхід
+
+## Featured projects
+
+### [UTTER-MODERN](https://github.com/DmytroZyniar/UTTER-MODERN)
+
+AI-наставник для практики розмовної англійської та української. Поєднує realtime-голосове спілкування, розпізнавання мовлення, AI-фідбек, text-to-speech, прогрес користувача, автентифікацію та історію сесій.
+
+**Стек:** TypeScript, React Native, Next.js, Python, WebSockets, PostgreSQL, Redis, Docker
+
+### [Content Messenger](https://github.com/DmytroZyniar/chat-msg)
+
+Realtime-вебмесенджер із захищеними маршрутами, авторизацією за номером телефону, приватними чатами, вкладеннями, модерацією, audit logs і role-based access control.
+
+**Стек:** React, TypeScript, Vite, Tailwind CSS, Express, Socket.IO, PostgreSQL, Prisma
+
+### [Telegram Video Note Bot](https://github.com/DmytroZyniar/tg_kruzok)
+
+Telegram-бот, який перетворює завантажені відео на круглі відеоповідомлення з обробкою через FFmpeg.
+
+**Стек:** Python, Telegram Bot API, FFmpeg
+
+### [Telegram Automation Platform](https://github.com/DmytroZyniar/Verb-Telegram)
+
+Модульна Telegram-система з кількома акаунтами, control panel, AI-персоналізацією повідомлень, dry-run режимом і тестами.
+
+**Стек:** Python, Telethon, asyncio, NVIDIA API, JSON, pytest
+
+## Як я працюю
+
+- Проєктую системи з чіткими межами та підтримуваними інтерфейсами.
+- Враховую безпеку, приватність, observability та відновлення після помилок.
+- Розвиваю продукт маленькими перевірюваними ітераціями.
+- Поєдную цілі продукту з практичними інженерними рішеннями.
+
+## Контакти
+
+Якщо вам потрібна людина, яка поєднує hands-on розробку з технічним лідерством — пишіть.
+
+**Email:** [dmytrozyniar@gmail.com](mailto:dmytrozyniar@gmail.com)
+
+**Telegram:** [@mrbuur](https://t.me/mrbuur)
