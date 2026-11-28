@@ -46,6 +46,20 @@ I also have CTO experience at OTE Studio, where I worked on technical direction,
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,java,cs,cpp,postgres,redis,docker,git,github" alt="Tech stack" />
 </p>
 
+## Technical skills
+
+**Languages:** TypeScript, JavaScript, Python, C#, Java, C++
+
+**Frontend & mobile:** React, React Native, Next.js, Vite, Tailwind CSS, Expo
+
+**Backend:** Node.js, Express, FastAPI, Django, Spring Boot, WebSockets, Socket.IO, REST APIs
+
+**Data & infrastructure:** PostgreSQL, Prisma, Redis, SQLite, Docker, CI/CD, Linux
+
+**AI & realtime:** LLM integrations, speech-to-text, text-to-speech, voice pipelines, structured AI responses, realtime event systems
+
+**Leadership:** technical strategy, architecture, team coordination, code review, delivery planning, product-focused engineering
+
 ## Featured projects
 
 ### [UTTER-MODERN](https://github.com/DmytroZyniar/UTTER-MODERN)
@@ -71,20 +85,6 @@ Telegram bot that converts uploaded videos into native circular video notes, inc
 Modular Telegram automation system with multiple accounts, a control panel, AI-assisted message personalization, concurrency-safe history, dry-run mode, and tests.
 
 **Stack:** Python, Telethon, asyncio, NVIDIA API, JSON persistence, pytest
-
-## Technical skills
-
-**Languages:** TypeScript, JavaScript, Python, C#, Java, C++
-
-**Frontend & mobile:** React, React Native, Next.js, Vite, Tailwind CSS, Expo
-
-**Backend:** Node.js, Express, FastAPI, Django, Spring Boot, WebSockets, Socket.IO, REST APIs
-
-**Data & infrastructure:** PostgreSQL, Prisma, Redis, SQLite, Docker, CI/CD, Linux
-
-**AI & realtime:** LLM integrations, speech-to-text, text-to-speech, voice pipelines, structured AI responses, realtime event systems
-
-**Leadership:** technical strategy, architecture, team coordination, code review, delivery planning, product-focused engineering
 
 ## How I work
 
