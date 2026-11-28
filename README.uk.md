@@ -59,45 +59,23 @@
   <img src="https://skillicons.dev/icons?i=postgres,redis,docker,linux,git,github" alt="Data and infrastructure stack" />
 </p>
 
-## Technical skills
+## Технічні навички (з чим маю практичний досвід)
 
-### Мови та основи розробки
+**Мови:** TypeScript, JavaScript, Python, Java, C#, C++
 
-- **TypeScript / JavaScript** — frontend-застосунки, backend-сервіси, realtime-клієнти, API-інтеграції та спільні типи.
-- **Python** — Telegram-боти, FastAPI-сервіси, автоматизація, AI-інтеграції, обробка мовлення та утиліти для роботи з даними.
-- **Java / C# / C++** — обʼєктно-орієнтоване програмування, desktop- і backend-розробка, мережеве та системне програмування.
+**Frontend:** HTML5, CSS3, React, Next.js, Vite, Tailwind CSS
 
-### Frontend та mobile
+**Mobile:** React Native, Expo
 
-- **React, Next.js, Vite** — адаптивні вебінтерфейси, захищені маршрути, dashboard-и, авторизація та продуктовий UI.
-- **React Native, Expo** — основи кросплатформної мобільної розробки та інтеграції з можливостями пристроїв.
-- **HTML5, CSS3, Tailwind CSS** — доступна розмітка, responsive-дизайн, повторно використовувані компоненти та dark-mode інтерфейси.
+**Backend та API:** Node.js, Express, FastAPI, Django, Spring Boot, REST API, WebSockets, Socket.IO
 
-### Backend та API
+**Дані:** PostgreSQL, Prisma, Redis, SQLite
 
-- **Node.js, Express, FastAPI, Django, Spring Boot** — REST API, бізнес-логіка, автентифікація, валідація, фонові процеси та інтеграції із сервісами.
-- **WebSockets та Socket.IO** — realtime-месенджери, streaming-події, голосові сесії, сповіщення та керування зʼєднаннями.
-- **Безпека та контроль доступу** — JWT, refresh tokens, RBAC, rate limiting, валідація даних, protected routes та audit logs.
+**Інфраструктура та інструменти:** Docker, Linux, Git, GitHub, CI/CD
 
-### Дані та інфраструктура
+**AI та realtime:** LLM-інтеграції, speech-to-text, text-to-speech, голосові пайплайни, структуровані AI-відповіді, realtime-системи
 
-- **PostgreSQL, Prisma, Redis, SQLite** — реляційні моделі, міграції, ORM, кешування, контекст сесій та історія даних.
-- **Docker та Linux** — контейнеризовані сервіси, локальні середовища, деплой і troubleshooting у production.
-- **Git, GitHub, CI/CD** — робота з гілками, історією коду, репозиторіями, автоматичними перевірками та релізами.
-
-### AI, voice та realtime-продукти
-
-- **LLM-інтеграції** — структуровані промпти, валідовані JSON-відповіді, контекст діалогу, fallback-сценарії та AI-функції продукту.
-- **Голосові технології** — speech-to-text, text-to-speech, voice activity detection, мультимовний ввід, streaming-аудіо та налаштування голосу.
-- **Realtime-системи** — event-driven архітектура, streaming-пайплайни, стан сесій, контроль latency та відновлення після помилок.
-
-### Технічне лідерство
-
-- Технічна стратегія та архітектурні рішення.
-- Координація команди з 12 людей.
-- Перетворення продуктових вимог на конкретні задачі.
-- Code review, документація, тестування, observability та планування delivery.
-- Баланс між швидкістю розробки, підтримуваністю, безпекою та якістю продукту.
+**Лідерство:** технічна стратегія, архітектура, координація команди, code review, планування delivery, продуктовий підхід
 ## Featured projects
 
 ### [UTTER-MODERN](https://github.com/DmytroZyniar/UTTER-MODERN)
