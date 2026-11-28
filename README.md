@@ -1,10 +1,10 @@
 <div align="center">
 
-# Дмитро Зиняр
+# Dmytro Zyniar
 
-### Student Developer | Realtime Systems | Applied AI
+### CTO / Technical Lead · Full-Stack Engineer · Applied AI
 
-Full-stack розробник і студент, який створює веб-, мобільні та серверні застосунки.
+I build and lead practical software products across web, mobile, realtime systems, and AI-powered experiences.
 
 [GitHub](https://github.com/DmytroZyniar) · [Email](mailto:dmytrozyniar@gmail.com)
 
@@ -12,85 +12,65 @@ Full-stack розробник і студент, який створює веб-
 
 ---
 
-## Про мене
+## About me
 
-Я розробник, який працює над практичними проєктами у сфері веброзробки, мобільних застосунків, realtime-систем та прикладного штучного інтелекту.
+I am a full-stack engineer and technical leader focused on turning ideas into working products. As a CTO / Technical Lead, I own technical direction, architecture, delivery priorities, and engineering coordination for a team of 12 people.
 
-Мене цікавлять архітектура програмного забезпечення, голосові технології, месенджери, безпека та створення повноцінних продуктів.
+My strongest areas are backend architecture, realtime communication, voice interfaces, applied AI, authentication, data systems, and production deployment. I enjoy working across the stack — from product decisions and system design to implementation, testing, and release.
 
-## Технологічний стек
+**Open to remote opportunities** in technical leadership, full-stack engineering, backend engineering, and AI-powered products.
 
-### Frontend
+## Featured projects
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### [UTTER-MODERN](https://github.com/DmytroZyniar/UTTER-MODERN)
 
-### Backend
+AI language mentor for practicing spoken English and Ukrainian. The product combines realtime voice communication, speech recognition, structured AI feedback, text-to-speech, learner progress, authentication, and persistent session history.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+**Stack:** TypeScript, React Native, Next.js, Python, WebSockets, PostgreSQL, Redis, Docker
 
-### Системне програмування
+### [Content Messenger](https://github.com/DmytroZyniar/chat-msg)
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+Realtime web messenger with protected routes, phone authentication, private chats, attachments, moderation tools, audit logs, privacy settings, and role-based access control.
 
-## Основні проєкти
+**Stack:** React, TypeScript, Vite, Tailwind CSS, Express, Socket.IO, PostgreSQL, Prisma
 
-### UTTER
+### [Telegram Video Note Bot](https://github.com/DmytroZyniar/tg_kruzok)
 
-Платформа для практики англійської мови з голосовим AI-наставником.
+Telegram bot that converts uploaded videos into native circular video notes, including duration limits, audio handling, and FFmpeg-based processing.
 
-Можливості:
+**Stack:** Python, Telegram Bot API, FFmpeg
 
-- голосове спілкування в реальному часі;
-- розпізнавання мовлення;
-- генерація відповідей за допомогою LLM;
-- синтез мовлення;
-- аналіз відповідей користувача;
-- автентифікація та рольова модель доступу.
+### [Telegram Automation Platform](https://github.com/DmytroZyniar/Verb-Telegram)
 
-Технології: React Native, Next.js, TypeScript, Python, WebSockets, PostgreSQL, Redis, Docker.
+Modular Telegram automation system with multiple accounts, a control panel, AI-assisted message personalization, concurrency-safe history, dry-run mode, and tests.
 
-Статус: активна розробка.
+**Stack:** Python, Telethon, asyncio, NVIDIA API, JSON persistence, pytest
 
-[Переглянути репозиторій](https://github.com/DmytroZyniar/UTTER-MODERN)
+## Technical skills
 
-### Content Messenger
+**Languages:** TypeScript, JavaScript, Python, C#, Java, C++
 
-Месенджер із підтримкою realtime-чатів, вкладень, двофакторної автентифікації та функцій приватності.
+**Frontend & mobile:** React, React Native, Next.js, Vite, Tailwind CSS, Expo
 
-Технології: TypeScript, Node.js, React, PostgreSQL, Prisma, Pusher.
+**Backend:** Node.js, Express, FastAPI, Django, Spring Boot, WebSockets, Socket.IO, REST APIs
 
-Статус: у розробці.
+**Data & infrastructure:** PostgreSQL, Prisma, Redis, SQLite, Docker, CI/CD, Linux
 
-[Переглянути репозиторій](https://github.com/DmytroZyniar/chat-msg)
+**AI & realtime:** LLM integrations, speech-to-text, text-to-speech, voice pipelines, structured AI responses, realtime event systems
 
-## Поточний фокус
+**Leadership:** technical strategy, architecture, team coordination, code review, delivery planning, product-focused engineering
 
-- backend-розробка;
-- realtime-системи;
-- голосові та AI-функції;
-- проєктування архітектури;
-- безпека та контроль доступу;
-- PostgreSQL, Redis і Docker;
-- тестування, моніторинг і розгортання.
+## How I work
 
-## Принципи роботи
+- Design systems around clear boundaries and maintainable interfaces.
+- Keep security, privacy, observability, and failure recovery in scope from the start.
+- Move from prototype to production through small, testable increments.
+- Connect product goals with practical engineering decisions.
 
-- писати зрозумілий і підтримуваний код;
-- розбиратися в архітектурі, а не лише в окремих функціях;
-- приділяти увагу безпеці та приватності;
-- постійно вдосконалювати свої навички.
+## Contact
 
-## Контакти
+If you are building a product and need someone who can combine hands-on engineering with technical leadership, feel free to reach out.
 
-Email: [dmytrozyniar@gmail.com](mailto:dmytrozyniar@gmail.com)
+**Email:** [dmytrozyniar@gmail.com](mailto:dmytrozyniar@gmail.com)
 
-GitHub: [github.com/DmytroZyniar](https://github.com/DmytroZyniar)
+**GitHub:** [github.com/DmytroZyniar](https://github.com/DmytroZyniar)
