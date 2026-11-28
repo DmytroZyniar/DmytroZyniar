@@ -60,21 +60,43 @@ I also have CTO experience at OTE Studio, where I worked on technical direction,
 
 ## Technical skills
 
-**Languages:** TypeScript, JavaScript, Python, Java, C#, C++
+### Languages & core development
 
-**Frontend:** HTML5, CSS3, React, Next.js, Vite, Tailwind CSS
+- **TypeScript / JavaScript** — frontend applications, backend services, realtime clients, API integrations, and shared types.
+- **Python** — Telegram bots, FastAPI services, automation, AI integrations, speech-processing tools, and data utilities.
+- **Java / C# / C++** — object-oriented programming, desktop and backend coursework, networking, and system-level fundamentals.
 
-**Mobile:** React Native, Expo
+### Frontend & mobile
 
-**Backend & APIs:** Node.js, Express, FastAPI, Django, Spring Boot, REST APIs, WebSockets, Socket.IO
+- **React, Next.js, Vite** — responsive web interfaces, protected routes, dashboards, authentication flows, and product-focused UI.
+- **React Native, Expo** — cross-platform mobile application foundations and native device integrations.
+- **HTML5, CSS3, Tailwind CSS** — accessible layouts, responsive design, reusable UI patterns, and dark-mode interfaces.
 
-**Data:** PostgreSQL, Prisma, Redis, SQLite
+### Backend & APIs
 
-**Infrastructure & tools:** Docker, Linux, Git, GitHub, CI/CD
+- **Node.js, Express, FastAPI, Django, Spring Boot** — REST APIs, business logic, authentication, validation, background workflows, and service integrations.
+- **WebSockets and Socket.IO** — realtime messaging, streaming events, live voice sessions, notifications, and connection handling.
+- **Security and access control** — JWT authentication, refresh tokens, RBAC, rate limiting, input validation, protected routes, and audit logs.
 
-**AI & realtime:** LLM integrations, speech-to-text, text-to-speech, voice pipelines, structured AI responses, realtime event systems
+### Data & infrastructure
 
-**Leadership:** technical strategy, architecture, team coordination, code review, delivery planning, product-focused engineering
+- **PostgreSQL, Prisma, Redis, SQLite** — relational data models, migrations, ORM-based access, caching, session context, and persistent history.
+- **Docker and Linux** — containerized services, local development environments, deployment workflows, and production troubleshooting.
+- **Git, GitHub, CI/CD** — branching, code history, repository workflows, automated checks, and release preparation.
+
+### AI, voice & realtime products
+
+- **LLM integrations** — structured prompts, validated JSON responses, conversation context, fallback behavior, and product-specific AI workflows.
+- **Speech technologies** — speech-to-text, text-to-speech, voice activity detection, multilingual input, audio streaming, and voice preferences.
+- **Realtime systems** — event-driven architecture, streaming pipelines, session state, latency awareness, and reliable error recovery.
+
+### Technical leadership
+
+- Technical strategy and architecture decisions.
+- Coordination of a 12-person engineering team.
+- Breaking product requirements into practical deliverables.
+- Code review, technical documentation, testing, observability, and delivery planning.
+- Balancing speed of development with maintainability, security, and product quality.
 ## Featured projects
 
 ### [UTTER-MODERN](https://github.com/DmytroZyniar/UTTER-MODERN)
