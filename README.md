@@ -8,6 +8,8 @@ I build and lead practical software products across web, mobile, realtime system
 
 [GitHub](https://github.com/DmytroZyniar) · [Telegram](https://t.me/mrbuur) · [Email](mailto:dmytrozyniar@gmail.com)
 
+[English](README.md) · [Українська](README.uk.md)
+
 <img src="https://komarev.com/ghpvc/?username=DmytroZyniar&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
 </div>
