@@ -12,7 +12,6 @@ I build and lead practical software products across web, mobile, realtime system
 
 </div>
 
----
 
 ## About me
 
