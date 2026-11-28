@@ -1,6 +1,6 @@
 <div align="center">
 
-# Dmytro Zyniar
+# Hi i'm Dmytro Zyniar
 
 ### CTO / Technical Lead · Full-Stack Engineer · Applied AI
 
