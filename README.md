@@ -34,9 +34,9 @@ I also have CTO experience at OTE Studio, where I worked on technical direction,
 - Connected product priorities with practical engineering decisions.
 - Kept delivery, maintainability, security, and reliability in focus.
 
-### Project Lead / Full-Stack Developer — UTTER-MODERN
+### Full-Stack Developer — UTTER-MODERN
 
-- Designed and developed an AI language mentor for spoken English and Ukrainian.
+- Contributed to the development of an AI language mentor for spoken English and Ukrainian.
 - Worked across realtime voice communication, speech recognition, AI responses, text-to-speech, authentication, databases, and deployment.
 - Built the product as a complete system rather than an isolated demo.
 ## Tech stack
