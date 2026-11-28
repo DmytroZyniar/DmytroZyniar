@@ -99,4 +99,4 @@ If you are building a product and need someone who can combine hands-on engineer
 
 **Email:** [dmytrozyniar@gmail.com](mailto:dmytrozyniar@gmail.com)
 
-**GitHub:** [github.com/DmytroZyniar](https://github.com/DmytroZyniar)\n\n**Telegram:** [@mrbuur](https://t.me/mrbuur)
+**Telegram:** [@mrbuur](https://t.me/mrbuur)
