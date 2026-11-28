@@ -61,18 +61,21 @@
 
 ## Technical skills
 
-**Мови:** TypeScript, JavaScript, Python, C#, Java, C++
+**Мови:** TypeScript, JavaScript, Python, Java, C#, C++
 
-**Frontend і mobile:** React, React Native, Next.js, Vite, Tailwind CSS, Expo
+**Frontend:** HTML5, CSS3, React, Next.js, Vite, Tailwind CSS
 
-**Backend:** Node.js, Express, FastAPI, Django, Spring Boot, WebSockets, Socket.IO, REST API
+**Mobile:** React Native, Expo
 
-**Дані та інфраструктура:** PostgreSQL, Prisma, Redis, SQLite, Docker, CI/CD, Linux
+**Backend та API:** Node.js, Express, FastAPI, Django, Spring Boot, REST API, WebSockets, Socket.IO
+
+**Дані:** PostgreSQL, Prisma, Redis, SQLite
+
+**Інфраструктура та інструменти:** Docker, Linux, Git, GitHub, CI/CD
 
 **AI та realtime:** LLM-інтеграції, speech-to-text, text-to-speech, голосові пайплайни, структуровані AI-відповіді, realtime-системи
 
 **Лідерство:** технічна стратегія, архітектура, координація команди, code review, планування delivery, продуктовий підхід
-
 ## Featured projects
 
 ### [UTTER-MODERN](https://github.com/DmytroZyniar/UTTER-MODERN)
