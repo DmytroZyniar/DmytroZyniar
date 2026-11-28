@@ -16,12 +16,30 @@ I build and lead practical software products across web, mobile, realtime system
 
 ## About me
 
-I am a full-stack engineer and technical leader focused on turning ideas into working products. As a CTO / Technical Lead, I own technical direction, architecture, delivery priorities, and engineering coordination for a team of 12 people.
+I’m Dmytro Zyniar, a full-stack engineer and technical leader from Rivne, Ukraine. I build web, mobile, backend, realtime, and AI-powered products — from the first architecture decisions to deployment and ongoing improvement.
 
-My strongest areas are backend architecture, realtime communication, voice interfaces, applied AI, authentication, data systems, and production deployment. I enjoy working across the stack — from product decisions and system design to implementation, testing, and release.\n\nI also have CTO experience at OTE Studio, where I contributed to technical direction, product development, and engineering coordination.
+My work combines hands-on engineering with product thinking. I care about how a system is designed, how users experience it, how securely data is handled, and how reliably the product runs in production.
+
+I’m especially interested in backend architecture, realtime communication, voice interfaces, applied AI, authentication, databases, and developer-friendly infrastructure. I’m comfortable moving between frontend, backend, mobile, DevOps, and technical leadership when the product needs it.
+
+I also have CTO experience at OTE Studio, where I worked on technical direction, product development, and engineering coordination for a team of 12 people.
 
 **Open to remote opportunities** in technical leadership, full-stack engineering, backend engineering, and AI-powered products.
 
+## Experience
+
+### CTO / Technical Lead — OTE Studio
+
+- Owned technical direction and architecture decisions.
+- Coordinated the work of a 12-person team and helped turn product ideas into deliverable features.
+- Connected product priorities with practical engineering decisions.
+- Kept delivery, maintainability, security, and reliability in focus.
+
+### Project Lead / Full-Stack Developer — UTTER-MODERN
+
+- Designed and developed an AI language mentor for spoken English and Ukrainian.
+- Worked across realtime voice communication, speech recognition, AI responses, text-to-speech, authentication, databases, and deployment.
+- Built the product as a complete system rather than an isolated demo.
 ## Tech stack
 
 <p align="center">
