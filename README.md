@@ -27,6 +27,7 @@ My strongest areas are backend architecture, realtime communication, voice inter
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,java,cs,cpp,postgres,redis,docker,git,github" alt="Tech stack" />
 </p>
+
 ## Featured projects
 
 ### [UTTER-MODERN](https://github.com/DmytroZyniar/UTTER-MODERN)
